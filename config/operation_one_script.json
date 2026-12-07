@@ -1,0 +1,7 @@
+{
+  "package": "operation-one-script",
+  "target": "Operation One",
+  "version": "v1.1.0",
+  "arch": "x86_64",
+  "salt": "fc6325"
+}
